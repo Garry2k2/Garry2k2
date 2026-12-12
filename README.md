@@ -39,7 +39,7 @@ I'm an **AI/ML Engineer** passionate about developing intelligent systems and so
 - **[CNN-object-detection](https://github.com/Garry2k2/CNN-object-detection)** - Deep learning project for object detection using Convolutional Neural Networks
 - **[Object-Detection-using-YOLOv8](https://github.com/Garry2k2/Object-Detection-using-YOLOv8)** - State-of-the-art object detection implementation using YOLOv8
 - **[Tooth-Detection](https://github.com/Garry2k2/Tooth-Detection)** - Specialized dental image analysis using computer vision
-- **[Real-time-person-counter-and-segmentation](https://github.com/Garry2k2/Real-time-person-counter-and-segmentation)** - 
+- **[Real-time-person-counter-and-segmentation](https://github.com/Garry2k2/Real-time-person-counter-and-segmentation)** - real time person segmentation(M/F) and head counter using YOLO11 and Insightface
 
 ### 🖼️ Image & NLP Applications
 - **[Image-captioner-using-deep-learning](https://github.com/Garry2k2/Image-captioner-using-deep-learning)** - Automatic image caption generation using deep learning models
